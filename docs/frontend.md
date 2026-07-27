@@ -3,11 +3,7 @@
 ## Tartalomjegyzék
 
 - [Frontend fejlesztői dokumentáció](#frontend-fejlesztői-dokumentáció)
-<<<<<<< HEAD
-- [Tartalomjegyzék](#tartalomjegyzék)
-=======
   - [Tartalomjegyzék](#tartalomjegyzék)
->>>>>>> a2e953b19eb654f8b31ee56272b0bf35f1ebef74
   - [Áttekintés](#áttekintés)
   - [Bejelentkezési oldal](#bejelentkezési-oldal)
   - [Fő alkalmazás oldal](#fő-alkalmazás-oldal)

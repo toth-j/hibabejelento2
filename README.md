@@ -40,11 +40,7 @@ Az adatokat egy adatbázisban kell tárolni, amelyet egy API-n keresztül lehet 
 ### Indítás
 
 * A szerver indítása: `npm start` vagy `node server.js`
-<<<<<<< HEAD
-* Az alkalmazás elérhető lesz a `http://localhost:5000` címen.
-=======
 * Az alkalmazás elérhető lesz a `http://localhost:3000` címen.
->>>>>>> a2e953b19eb654f8b31ee56272b0bf35f1ebef74
 
 ## Dokumentáció
 
